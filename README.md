@@ -2,7 +2,6 @@
 
 Hier findest du die Präsentation, Beispiele und Aufgaben zum **ersten Kursabend am 4. Dezember 2026**. Im Kurs lernst du, technische Informationen mit Markdown zu strukturieren, Entscheidungen zu begründen und deine Dokumentation mit Git zu versionieren.
 
-
 ## Kursunterlagen und Aufgaben
 
 | Nr. | Thema | Inhalt und Einstieg |
